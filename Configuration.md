@@ -22,11 +22,11 @@ Below are the "keys", you can modify the value for them by using ```-D``` parame
 > By default path: ```src/test/resources/TestsImportedFromJira``` will be used. This directory will be created before tests start, it is where ```curl``` command will output imported test data in a .feature file. If you want to change this be careful with ```.gitignore``` file and not commit unrelated files to your repo by mistake.
 
 #Example
-- bare minimum example
+- bare minimum example:
 
 ```mvn clean verify -DjiraRootURL=https://jira.johndoeinc.com -DjiraUsername=johndoe -DjiraPassword=ilovejanedoe -DjiraIssueKeys=ABC-123;ABC-456```
 
-- exhaustive example
+- exhaustive example:
 
 ```mvn clean verify -DchromedriverBinaryPath=C:\user\chromedriver.exe -DjiraRootURL=https://jira.johndoeinc.com -DjiraUsername=johndoe -DjiraPassword=ilovejanedoe -DjiraIssueKeys=ABC-123;ABC-456 -DimportedScenarioFilepath=C:\user\importedTestData```
 
