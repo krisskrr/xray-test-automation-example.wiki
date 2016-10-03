@@ -7,7 +7,7 @@ Below are the "keys", you can modify the value for them by using ```-D``` parame
 > With this key you can overwrite the default path location of chromedriver.exe (this binary is present in the project, I doubt you will need to overwrite it);
 
 - jiraRootURL
-
+> required for curl command to know what address you are hitting (default is: https://jira.atlassian.com)
 
 - jiraUsername
 - jiraPassword
