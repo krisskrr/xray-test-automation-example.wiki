@@ -3,12 +3,14 @@ Project has **SystemProperties** Class that stores public static Strings populat
 
 Below are the "keys", you can modify the value for them by using ```-D``` parameter when running ```mvn``` command from terminal or configure System variables when running the project from whatever CI tool you use.
 
-1 chromedriverBinaryPath -- test
-2 jiraRootURL
-3 jiraUsername
-4 jiraPassword
-5 jiraIssueKeys
-6 importedScenarioFilepath
+- chromedriverBinaryPath
+
+With this key you can overwrite the default path location of chromedriver.exe (this binary is present in the project, I doubt you will need to overwrite it);
+- jiraRootURL
+- jiraUsername
+- jiraPassword
+- jiraIssueKeys
+- importedScenarioFilepath
 
 #Example
 ```mvn clean verify ....TODO```
