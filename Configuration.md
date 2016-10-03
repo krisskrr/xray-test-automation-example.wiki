@@ -4,6 +4,7 @@ Project has **SystemProperties** Class that stores public static Strings populat
 Below are the "keys", you can modify the value for them by using ```-D``` parameter when running ```mvn``` command from terminal or configure System variables when running the project from whatever CI tool you use.
 
 - chromedriverBinaryPath
+
 test
 - jiraRootURL
 - jiraUsername
