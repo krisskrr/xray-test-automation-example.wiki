@@ -6,8 +6,9 @@ Below are the "keys", you can modify the value for them by using ```-D``` parame
 - chromedriverBinaryPath
 > With this key you can overwrite the default path location of chromedriver.exe (this binary is present in the project, I doubt you will need to overwrite it);
 
-
 - jiraRootURL
+
+
 - jiraUsername
 - jiraPassword
 - jiraIssueKeys
