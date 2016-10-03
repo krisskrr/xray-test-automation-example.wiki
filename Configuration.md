@@ -8,4 +8,4 @@ Project has SystemProperty Class that stores public static Strings populated via
     public static String JIRA_PASSWORD = System.getProperty("jiraPassword", "remember_to_set_system_property_for_jiraPassword");
     public static String JIRA_ISSUE_KEYS = System.getProperty("jiraIssueKeys", "remember_to_set_system_property_for_jiraIssueKeys_like_ABC-123;ABC-456");
     public static String IMPORTED_SCENARIO_FILEPATH = System.getProperty("importedScenarioFilepath", "src/test/resources/TestsImportedFromJira");
-}
+    }
