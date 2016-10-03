@@ -23,9 +23,11 @@ Below are the "keys", you can modify the value for them by using ```-D``` parame
 
 #Example
 - bare minimum example
+
 ```mvn clean verify -DjiraRootURL=https://jira.johndoeinc.com -DjiraUsername=johndoe -DjiraPassword=ilovejanedoe -DjiraIssueKeys=ABC-123;ABC-456```
 
 - exhaustive example
+
 ```mvn clean verify -DchromedriverBinaryPath=C:\user\chromedriver.exe -DjiraRootURL=https://jira.johndoeinc.com -DjiraUsername=johndoe -DjiraPassword=ilovejanedoe -DjiraIssueKeys=ABC-123;ABC-456 -DimportedScenarioFilepath=C:\user\importedTestData```
 
 In exhaustive example the user decided that he does not want to use the default properties and overwrote them.
