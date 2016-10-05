@@ -33,6 +33,6 @@ Below are the "keys", you can modify the value for them by using ```-D``` parame
 
 - exhaustive example:
 
-```mvn clean verify -DchromedriverBinaryPath=C:\user\chromedriver.exe -DjiraRootURL=https://jira.johndoeinc.com -DjiraUsername=johndoe -DjiraPassword=ilovejanedoe -DjiraIssueKeys=ABC-123;ABC-456 -DimportedScenarioDirectory=C:\user\importedTestData``` -DcucumberJsonReportFilepath=target/mydirectory/myCukesReport.json
+```mvn clean verify -DchromedriverBinaryPath=C:\user\chromedriver.exe -DjiraRootURL=https://jira.johndoeinc.com -DjiraUsername=johndoe -DjiraPassword=ilovejanedoe -DjiraIssueKeys=ABC-123;ABC-456 -DimportedScenarioDirectory=C:\user\importedTestData -DcucumberJsonReportFilepath=target/mydirectory/myCukesReport.json```
 
 In exhaustive example the user decided that he does not want to use the default properties and overwrote them.
