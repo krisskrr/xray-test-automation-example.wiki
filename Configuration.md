@@ -6,17 +6,17 @@ Below are the "keys", you can modify the value for them by using ```-D``` parame
 - chromedriverBinaryPath ```(optional)```
 > default value is ```"src/test/resources/chromedriver.exe"```
 
-- jiraRootURL
+- **jiraRootURL**
 > default value is ```"https://jira.atlassian.com"```
 > required for curl command to know what address you are hitting with GET and POST requests
 
-- jiraUsername
+- **jiraUsername**
 > required for curl command to auth to JIRA (together with password it is Base64 encoded)
 
-- jiraPassword
+- **jiraPassword**
 > required for curl command to auth to JIRA (together with username it is Base64 encoded)
 
-- jiraIssueKeys
+- **jiraIssueKeys**
 > required for curl command to know which Xray issueKeys you want to import, test, and report back on (read about Xray REST api for info: http://confluence.xpand-addons.com/display/XRAY/Exporting+Cucumber+Tests+-+REST)
 
 - importedScenarioDirectory ```(optional)```
