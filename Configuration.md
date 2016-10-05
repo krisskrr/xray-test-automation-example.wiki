@@ -20,7 +20,7 @@ Below are the "keys", you can modify the value for them by using ```-D``` parame
 > required for curl command to know which Xray issueKeys you want to import, test, and report back on (read about Xray REST api for info: http://confluence.xpand-addons.com/display/XRAY/Exporting+Cucumber+Tests+-+REST)
 
 - importedScenarioDirectory ```(optional)```
-> By default path: ```target/TestsImportedFromJira``` will be used. This directory will be created before tests start, it is where ```curl``` command will output imported test data in a ```"/tests_imported_from_jira.feature"``` file. If you want to change this be careful and not commit unrelated files to your repo by mistake.
+> By default path: ```target/TestsImportedFromJira``` will be used. This directory will be created before tests start, it is where ```curl``` command will output imported test data in a ```"tests_imported_from_jira.feature"``` file. If you want to change this be careful and not commit unrelated files to your repo by mistake.
 
 - cucumberJsonReportFilepath ```(optional)```
 > default value is ```"target/cucumber.json"```
